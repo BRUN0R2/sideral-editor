@@ -55,31 +55,31 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@tauri-apps/api": "2.12.2",
-    "@tauri-apps/plugin-dialog": "2.7.2",
-    "@tauri-apps/plugin-process": "2.3.1",
-    "@tauri-apps/plugin-updater": "2.10.1",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-process": "2.4.0",
+    "@tauri-apps/plugin-updater": "2.14.1",
     "@vscode/codicons": "0.0.46-24",
     "@xterm/addon-fit": "0.11.0",
     "@xterm/xterm": "6.0.0",
     "jsonc-parser": "3.3.1",
-    "monaco-editor": "0.56.0",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "monaco-editor": "0.58.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@sideral/extension-sdk": "0.2.0",
     "@sideral/extension-testkit": "0.2.0",
-    "@biomejs/biome": "2.5.8",
-    "@tauri-apps/cli": "2.12.1",
-    "@types/node": "26.2.0",
-    "@types/react": "19.2.18",
-    "@types/react-dom": "19.2.4",
-    "@vitejs/plugin-react": "6.0.5",
-    "rolldown": "1.2.3",
-    "typescript": "7.0.2",
-    "vite": "8.2.1",
-    "vitest": "5.0.3"
+    "@biomejs/biome": "2.6.11",
+    "@tauri-apps/cli": "2.13.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "rolldown": "1.5.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
   },
   "overrides": {
     "dompurify": "3.4.16"
